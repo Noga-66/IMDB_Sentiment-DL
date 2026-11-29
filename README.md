@@ -11,7 +11,7 @@ streamlit run app.py
 
 ## Deploy (Streamlit Community Cloud)
 1. Push this repo to GitHub.
-2. Go to https://share.streamlit.io → **Create app** → pick this repo, branch `main`, file `app.py`.
+2. Go to https://imbdapp.streamlit.app/ → **Create app** → pick this repo, branch `main`, file `app.py`.
 3. In **Advanced settings** choose **Python 3.12**, then Deploy.
 
 ## Structure
