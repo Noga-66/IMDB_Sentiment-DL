@@ -3,6 +3,7 @@
 Streamlit app that classifies movie reviews as positive/negative using three models
 (BiLSTM, CNN, GRU) trained on the IMDB 50K dataset. GRU is the best (F1 = 0.892).
 
+live link (https://imbdapp.streamlit.app/)
 ## Run locally
 ```
 pip install -r requirements.txt
